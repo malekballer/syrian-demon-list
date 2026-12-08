@@ -993,6 +993,9 @@
       "2.1",
       "Long",
       "Fast-Paced",
+      "Timings",
+      "Chokepoints",
+      "Unbalanced",
       "Learny",
       "Flow",
       "Wave",
@@ -1571,6 +1574,7 @@
       "XL",
       "Circles",
       "Chokepoints",
+      "Nerve Control",
       "Wave"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/69685815.webp"
@@ -2159,7 +2163,8 @@
       "Unbalanced",
       "Learny",
       "High CPS",
-      "Nerve Control"
+      "Nerve Control",
+      "Cube"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/65588448.webp"
   },
@@ -2193,7 +2198,9 @@
     "tags": [
       "2.2",
       "XXL+",
-      "Nerve Control"
+      "Learny",
+      "Nerve Control",
+      "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/137586316.webp"
   },
@@ -3223,8 +3230,20 @@
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/127975974.webp"
   },
-  "58150142": {
+  "55624478": {
     "rank": 236,
+    "tags": [
+      "2.1",
+      "XXL",
+      "Chokepoints",
+      "Unbalanced",
+      "Nerve Control",
+      "Overall"
+    ],
+    "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/55624478.webp"
+  },
+  "58150142": {
+    "rank": 237,
     "tags": [
       "2.1",
       "XL",
@@ -3265,7 +3284,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/85670310.webp"
   },
   "104464785": {
-    "rank": 239,
+    "rank": 240,
     "tags": [
       "2.2",
       "Long",
@@ -3275,18 +3294,6 @@
       "Wave"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/104464785.webp"
-  },
-  "55624478": {
-    "rank": 240,
-    "tags": [
-      "2.1",
-      "XXL",
-      "Chokepoints",
-      "Unbalanced",
-      "Nerve Control",
-      "Overall"
-    ],
-    "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/55624478.webp"
   },
   "81721025": {
     "rank": 241,
@@ -4023,6 +4030,7 @@
       "Chokepoints",
       "Learny",
       "High CPS",
+      "Flow",
       "Cube",
       "Ship",
       "Wave"
@@ -8858,7 +8866,10 @@
     "tags": [
       "2.1",
       "XXL+",
-      "Nerve Control"
+      "Fast-Paced",
+      "Chokepoints",
+      "Nerve Control",
+      "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/58578389.webp"
   },
@@ -13006,6 +13017,7 @@
       "XXL+",
       "NONG",
       "Nerve Control",
+      "Ship",
       "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/99055657.webp"
@@ -13636,7 +13648,11 @@
       "2.1",
       "Medium",
       "Timings",
+      "Chokepoints",
+      "Unbalanced",
       "Learny",
+      "Memory",
+      "Gimmicky",
       "Duals",
       "Overall"
     ],
@@ -14859,6 +14875,7 @@
       "Long",
       "Timings",
       "Chokepoints",
+      "Slow-Paced",
       "Cube"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/96383314.webp"
@@ -16098,7 +16115,9 @@
       "2.2",
       "Long",
       "NONG",
+      "Clicksync",
       "Timings",
+      "Learny",
       "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/111230291.webp"
@@ -19218,6 +19237,7 @@
       "Gimmicky",
       "Slow-Paced",
       "Nerve Control",
+      "Ship",
       "Robot"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/107854141.webp"
