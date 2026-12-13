@@ -2476,6 +2476,7 @@
       "Medium",
       "NONG",
       "Fast-Paced",
+      "Timings",
       "Chokepoints",
       "Learny",
       "Memory",
@@ -3169,7 +3170,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/90891227.webp"
   },
   "144845980": {
-    "rank": 1668,
+    "rank": 1667,
     "tags": [
       "2.2",
       "Long",
@@ -3291,6 +3292,7 @@
       "Timings",
       "Chokepoints",
       "Unbalanced",
+      "Learny",
       "Wave",
       "Overall"
     ],
@@ -3310,7 +3312,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/91042484.webp"
   },
   "85670310": {
-    "rank": 1656,
+    "rank": 1655,
     "tags": [
       "2.1",
       "Long",
@@ -3665,6 +3667,7 @@
       "Fast-Paced",
       "Chokepoints",
       "Learny",
+      "Nerve Control",
       "Duals",
       "Overall"
     ],
@@ -5387,6 +5390,7 @@
       "Long",
       "Clicksync",
       "Fast-Paced",
+      "Chokepoints",
       "High CPS",
       "Flow",
       "Wave",
@@ -7120,7 +7124,6 @@
       "Timings",
       "Chokepoints",
       "Learny",
-      "Gimmicky",
       "Slow-Paced",
       "Nerve Control",
       "Ship"
@@ -7711,8 +7714,6 @@
       "Timings",
       "Nerve Control",
       "Ship",
-      "Spider",
-      "New Swing",
       "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/111864313.webp"
@@ -9328,7 +9329,6 @@
       "Long",
       "Timings",
       "Chokepoints",
-      "Gimmicky",
       "Nerve Control",
       "Overall"
     ],
@@ -9537,7 +9537,6 @@
     "tags": [
       "2.1",
       "Long",
-      "Clicksync",
       "Timings",
       "High CPS",
       "Flow",
@@ -9920,7 +9919,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/95355264.webp"
   },
   "71692057": {
-    "rank": 1642,
+    "rank": 1641,
     "tags": [
       "2.1",
       "Long",
@@ -10028,7 +10027,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/36875204.webp"
   },
   "56916170": {
-    "rank": 1641,
+    "rank": 1640,
     "tags": [
       "2.1",
       "Long",
@@ -10778,6 +10777,7 @@
       "NONG",
       "Timings",
       "Unbalanced",
+      "Learny",
       "Ship",
       "UFO",
       "Wave"
@@ -11536,7 +11536,6 @@
       "2.1",
       "Long",
       "Fast-Paced",
-      "Gimmicky",
       "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/72941895.webp"
@@ -11888,6 +11887,7 @@
       "2.0",
       "Long",
       "Chokepoints",
+      "Unbalanced",
       "Memory",
       "Wave"
     ],
@@ -12678,7 +12678,6 @@
       "Fast-Paced",
       "Timings",
       "Chokepoints",
-      "Gimmicky",
       "Bossfight",
       "Wave",
       "Duals",
@@ -12789,6 +12788,7 @@
       "High CPS",
       "Gimmicky",
       "Cube",
+      "UFO",
       "Duals"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/67622133.webp"
@@ -13364,7 +13364,8 @@
       "Chokepoints",
       "Slow-Paced",
       "Wave",
-      "Old Swing"
+      "Old Swing",
+      "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/62551239.webp"
   },
@@ -13462,7 +13463,9 @@
       "Long",
       "Fast-Paced",
       "Timings",
+      "Chokepoints",
       "Flow",
+      "Duals",
       "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/87333912.webp"
@@ -14127,7 +14130,8 @@
       "XL",
       "Chokepoints",
       "Learny",
-      "Nerve Control"
+      "Nerve Control",
+      "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/95356862.webp"
   },
@@ -15771,6 +15775,7 @@
     "tags": [
       "1.9PS",
       "Long",
+      "Chokepoints",
       "Ship",
       "Wave",
       "Overall"
@@ -16049,6 +16054,7 @@
       "Unbalanced",
       "Learny",
       "High CPS",
+      "Gimmicky",
       "Ship"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/105290756.webp"
@@ -16497,7 +16503,7 @@
       "Long",
       "Timings",
       "Learny",
-      "Chokepoints",
+      "Duals",
       "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/76714808.webp"
@@ -16553,9 +16559,12 @@
       "Long",
       "Clicksync",
       "Fast-Paced",
+      "Chokepoints",
+      "Unbalanced",
       "Learny",
       "High CPS",
-      "Flow"
+      "Flow",
+      "Wave"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/63433024.webp"
   },
@@ -17869,6 +17878,8 @@
       "2.1",
       "Long",
       "Timings",
+      "Chokepoints",
+      "Unbalanced",
       "Slow-Paced",
       "Robot"
     ],
@@ -18003,8 +18014,10 @@
       "Medium",
       "NONG",
       "Clicksync",
+      "Timings",
       "Learny",
-      "High CPS"
+      "High CPS",
+      "New Swing"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/102562296.webp"
   },
@@ -18953,9 +18966,10 @@
     "tags": [
       "2.1",
       "Long",
-      "Overall",
       "Timings",
-      "Spider"
+      "Slow-Paced",
+      "Spider",
+      "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/73837161.webp"
   },
@@ -19143,7 +19157,10 @@
       "Long",
       "NONG",
       "Timings",
-      "Overall"
+      "Unbalanced",
+      "Ship",
+      "Ball",
+      "Wave"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/117563662.webp"
   },
@@ -19560,6 +19577,7 @@
       "Clicksync",
       "Learny",
       "Flow",
+      "Ship",
       "Overall"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/150134003.webp"
@@ -20214,19 +20232,8 @@
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/75857309.webp"
   },
-  "151088897": {
-    "rank": 1619,
-    "tags": [
-      "2.2",
-      "Long",
-      "Fast-Paced",
-      "Learny",
-      "Overall"
-    ],
-    "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/151088897.webp"
-  },
   "61936205": {
-    "rank": 1620,
+    "rank": 1619,
     "tags": [
       "2.1",
       "Long",
@@ -20238,7 +20245,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/61936205.webp"
   },
   "93549959": {
-    "rank": 1621,
+    "rank": 1620,
     "tags": [
       "2.1",
       "XXL+",
@@ -20251,7 +20258,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/93549959.webp"
   },
   "95764848": {
-    "rank": 1622,
+    "rank": 1621,
     "tags": [
       "2.2",
       "Long",
@@ -20265,7 +20272,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/95764848.webp"
   },
   "60708767": {
-    "rank": 1623,
+    "rank": 1622,
     "tags": [
       "2.1",
       "XL",
@@ -20278,7 +20285,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/60708767.webp"
   },
   "129365037": {
-    "rank": 1624,
+    "rank": 1623,
     "tags": [
       "2.2",
       "Long",
@@ -20289,7 +20296,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/129365037.webp"
   },
   "87326922": {
-    "rank": 1625,
+    "rank": 1624,
     "tags": [
       "1.6PS",
       "XXL",
@@ -20302,7 +20309,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/87326922.webp"
   },
   "72211008": {
-    "rank": 1626,
+    "rank": 1625,
     "tags": [
       "2.1",
       "Long",
@@ -20311,7 +20318,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/72211008.webp"
   },
   "87425029": {
-    "rank": 1627,
+    "rank": 1626,
     "tags": [
       "2.1",
       "Long",
@@ -20324,7 +20331,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/87425029.webp"
   },
   "119259720": {
-    "rank": 1628,
+    "rank": 1627,
     "tags": [
       "2.2",
       "XL",
@@ -20337,7 +20344,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/119259720.webp"
   },
   "89224784": {
-    "rank": 1629,
+    "rank": 1628,
     "tags": [
       "2.1",
       "Long",
@@ -20350,7 +20357,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/89224784.webp"
   },
   "134499333": {
-    "rank": 1630,
+    "rank": 1629,
     "tags": [
       "2.2",
       "Long",
@@ -20363,7 +20370,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/134499333.webp"
   },
   "107341811": {
-    "rank": 1631,
+    "rank": 1630,
     "tags": [
       "2.2",
       "XL",
@@ -20377,7 +20384,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/107341811.webp"
   },
   "75350544": {
-    "rank": 1632,
+    "rank": 1631,
     "tags": [
       "2.1",
       "Long",
@@ -20392,7 +20399,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/75350544.webp"
   },
   "142286828": {
-    "rank": 1633,
+    "rank": 1632,
     "tags": [
       "2.2",
       "Long",
@@ -20405,7 +20412,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/142286828.webp"
   },
   "109540067": {
-    "rank": 1634,
+    "rank": 1633,
     "tags": [
       "2.2",
       "XL",
@@ -20416,7 +20423,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/109540067.webp"
   },
   "147596472": {
-    "rank": 1635,
+    "rank": 1634,
     "tags": [
       "2.2",
       "Long",
@@ -20428,7 +20435,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/147596472.webp"
   },
   "105219294": {
-    "rank": 1636,
+    "rank": 1635,
     "tags": [
       "2.2",
       "Long",
@@ -20441,7 +20448,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/105219294.webp"
   },
   "75517608": {
-    "rank": 1637,
+    "rank": 1636,
     "tags": [
       "2.1",
       "Long",
@@ -20455,7 +20462,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/75517608.webp"
   },
   "13314218": {
-    "rank": 1638,
+    "rank": 1637,
     "tags": [
       "2.0",
       "Long",
@@ -20465,7 +20472,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/13314218.webp"
   },
   "72651677": {
-    "rank": 1639,
+    "rank": 1638,
     "tags": [
       "2.1",
       "Long",
@@ -20478,7 +20485,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/72651677.webp"
   },
   "20142657": {
-    "rank": 1640,
+    "rank": 1639,
     "tags": [
       "2.0",
       "Long",
@@ -20492,7 +20499,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/20142657.webp"
   },
   "57019271": {
-    "rank": 1643,
+    "rank": 1642,
     "tags": [
       "2.1",
       "Long",
@@ -20504,7 +20511,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/57019271.webp"
   },
   "138356396": {
-    "rank": 1644,
+    "rank": 1643,
     "tags": [
       "2.2",
       "Medium",
@@ -20518,7 +20525,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/138356396.webp"
   },
   "90661998": {
-    "rank": 1645,
+    "rank": 1644,
     "tags": [
       "2.1",
       "Long",
@@ -20528,7 +20535,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/90661998.webp"
   },
   "114264278": {
-    "rank": 1646,
+    "rank": 1645,
     "tags": [
       "2.2",
       "Medium",
@@ -20541,7 +20548,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/114264278.webp"
   },
   "76196489": {
-    "rank": 1647,
+    "rank": 1646,
     "tags": [
       "2.1",
       "Long",
@@ -20554,7 +20561,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/76196489.webp"
   },
   "132088589": {
-    "rank": 1648,
+    "rank": 1647,
     "tags": [
       "2.2",
       "Long",
@@ -20565,7 +20572,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/132088589.webp"
   },
   "141246340": {
-    "rank": 1649,
+    "rank": 1648,
     "tags": [
       "2.2",
       "Long",
@@ -20578,7 +20585,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/141246340.webp"
   },
   "141662502": {
-    "rank": 1650,
+    "rank": 1649,
     "tags": [
       "2.2",
       "Long",
@@ -20589,7 +20596,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/141662502.webp"
   },
   "94748298": {
-    "rank": 1651,
+    "rank": 1650,
     "tags": [
       "2.2",
       "Long",
@@ -20601,7 +20608,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/94748298.webp"
   },
   "113782971": {
-    "rank": 1652,
+    "rank": 1651,
     "tags": [
       "2.2",
       "Long",
@@ -20611,7 +20618,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/113782971.webp"
   },
   "116935154": {
-    "rank": 1653,
+    "rank": 1652,
     "tags": [
       "2.2",
       "Long",
@@ -20623,7 +20630,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/116935154.webp"
   },
   "117061407": {
-    "rank": 1654,
+    "rank": 1653,
     "tags": [
       "2.2",
       "Long",
@@ -20636,7 +20643,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/117061407.webp"
   },
   "102898797": {
-    "rank": 1655,
+    "rank": 1654,
     "tags": [
       "2.2",
       "Long",
@@ -20650,7 +20657,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/102898797.webp"
   },
   "109730342": {
-    "rank": 1657,
+    "rank": 1656,
     "tags": [
       "2.2",
       "Medium",
@@ -20664,7 +20671,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/109730342.webp"
   },
   "127305966": {
-    "rank": 1658,
+    "rank": 1657,
     "tags": [
       "2.2",
       "Long",
@@ -20674,7 +20681,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/127305966.webp"
   },
   "81148582": {
-    "rank": 1659,
+    "rank": 1658,
     "tags": [
       "2.1",
       "Long",
@@ -20687,7 +20694,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/81148582.webp"
   },
   "123912413": {
-    "rank": 1660,
+    "rank": 1659,
     "tags": [
       "2.2",
       "Long",
@@ -20700,7 +20707,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/123912413.webp"
   },
   "61079355": {
-    "rank": 1661,
+    "rank": 1660,
     "tags": [
       "2.1",
       "Long",
@@ -20713,7 +20720,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/61079355.webp"
   },
   "125040851": {
-    "rank": 1662,
+    "rank": 1661,
     "tags": [
       "2.2",
       "XXL",
@@ -20724,7 +20731,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/125040851.webp"
   },
   "114933189": {
-    "rank": 1663,
+    "rank": 1662,
     "tags": [
       "2.2",
       "Long",
@@ -20737,7 +20744,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/114933189.webp"
   },
   "60197839": {
-    "rank": 1664,
+    "rank": 1663,
     "tags": [
       "2.1",
       "Long",
@@ -20750,7 +20757,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/60197839.webp"
   },
   "78873287": {
-    "rank": 1665,
+    "rank": 1664,
     "tags": [
       "2.1",
       "Long",
@@ -20761,7 +20768,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/78873287.webp"
   },
   "2374518": {
-    "rank": 1666,
+    "rank": 1665,
     "tags": [
       "1.8",
       "Long",
@@ -20774,7 +20781,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/2374518.webp"
   },
   "146399247": {
-    "rank": 1667,
+    "rank": 1666,
     "tags": [
       "2.2",
       "Medium",
@@ -20784,6 +20791,17 @@
       "Wave"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/146399247.webp"
+  },
+  "151088897": {
+    "rank": 1668,
+    "tags": [
+      "2.2",
+      "Long",
+      "Fast-Paced",
+      "Learny",
+      "Overall"
+    ],
+    "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/151088897.webp"
   },
   "115370944": {
     "rank": 1669,
