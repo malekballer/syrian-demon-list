@@ -8017,22 +8017,8 @@
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/110453667.webp"
   },
-  "58811846": {
-    "rank": 611,
-    "tags": [
-      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
-      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-      "79f98946-eaaa-4fd0-ba65-e73055007701",
-      "8ef590da-0cb1-4da8-89c3-b7318067d2da",
-      "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-      "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
-      "f962bff4-a4dd-44f1-91c2-47e34f554284"
-    ],
-    "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/58811846.webp"
-  },
   "79023478": {
-    "rank": 612,
+    "rank": 611,
     "tags": [
       "79f98946-eaaa-4fd0-ba65-e73055007701",
       "8ef590da-0cb1-4da8-89c3-b7318067d2da",
@@ -8042,7 +8028,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/79023478.webp"
   },
   "37361518": {
-    "rank": 613,
+    "rank": 612,
     "tags": [
       "4a3d5e09-ff20-4fbf-82ce-d3cef30e0a95",
       "52c89b81-c65a-4bfe-99ac-c45249dbb727",
@@ -8054,7 +8040,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/37361518.webp"
   },
   "96314756": {
-    "rank": 614,
+    "rank": 613,
     "tags": [
       "1126a7d5-658a-4b03-91cb-698160156bbc",
       "7323b68e-e5c6-4ebc-a660-9241cc50df85",
@@ -8066,7 +8052,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/96314756.webp"
   },
   "128236384": {
-    "rank": 615,
+    "rank": 614,
     "tags": [
       "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
       "422128dd-9512-40ad-958c-3dd5a8582b3e",
@@ -8080,7 +8066,7 @@
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/128236384.webp"
   },
   "55382704": {
-    "rank": 616,
+    "rank": 615,
     "tags": [
       "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
       "264239a1-9478-4560-a1f6-d68e7e43575c",
@@ -8091,6 +8077,20 @@
       "ea20e1e4-2954-4511-ad58-6082931302bf"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/55382704.webp"
+  },
+  "58811846": {
+    "rank": 616,
+    "tags": [
+      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
+      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+      "79f98946-eaaa-4fd0-ba65-e73055007701",
+      "8ef590da-0cb1-4da8-89c3-b7318067d2da",
+      "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+      "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+      "f962bff4-a4dd-44f1-91c2-47e34f554284"
+    ],
+    "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/58811846.webp"
   },
   "73335285": {
     "rank": 617,
@@ -9700,8 +9700,10 @@
   "81161308": {
     "rank": 747,
     "tags": [
+      "1126a7d5-658a-4b03-91cb-698160156bbc",
       "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
       "2f0b395c-56de-4adc-8fa5-4680e4782144",
+      "422128dd-9512-40ad-958c-3dd5a8582b3e",
       "79f98946-eaaa-4fd0-ba65-e73055007701",
       "87f40027-6d99-42aa-8d47-e98b1872f310",
       "8ef590da-0cb1-4da8-89c3-b7318067d2da",
@@ -9775,7 +9777,14 @@
   },
   "126014901": {
     "rank": 753,
-    "tags": [],
+    "tags": [
+      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
+      "79f98946-eaaa-4fd0-ba65-e73055007701",
+      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+      "cb2c6069-1491-4560-acae-4af73a133683",
+      "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+      "f962bff4-a4dd-44f1-91c2-47e34f554284"
+    ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/126014901.webp"
   },
   "127776418": {
@@ -13250,9 +13259,12 @@
   "153345303": {
     "rank": 1038,
     "tags": [
+      "0ccb4d72-a68f-48fe-acce-7b1363c55698",
       "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
       "4e2d5e89-a95f-4804-b9b0-d9e02977b2f6",
+      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
       "cb2c6069-1491-4560-acae-4af73a133683",
+      "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
       "f962bff4-a4dd-44f1-91c2-47e34f554284"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/153345303.webp"
@@ -15317,8 +15329,7 @@
       "8ef590da-0cb1-4da8-89c3-b7318067d2da",
       "a5120814-7f23-46b9-97d0-18e9ccd57bff",
       "ea20e1e4-2954-4511-ad58-6082931302bf",
-      "ea3f89d3-d9d7-422a-b5c0-2f1639074a69",
-      "fa159193-0edf-47cf-915d-0163167e4221"
+      "ea3f89d3-d9d7-422a-b5c0-2f1639074a69"
     ],
     "thumbnail": "https://raw.githubusercontent.com/All-Rated-Extreme-Demon-List/Thumbnails/main/levels/full/59141478.webp"
   },
@@ -17561,7 +17572,6 @@
   "89192645": {
     "rank": 1399,
     "tags": [
-      "0ccb4d72-a68f-48fe-acce-7b1363c55698",
       "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
       "52c89b81-c65a-4bfe-99ac-c45249dbb727",
       "7323b68e-e5c6-4ebc-a660-9241cc50df85",
