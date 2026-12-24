@@ -1,4 +1,4 @@
-# 🇸🇾 Syrian Demon List
+# WE MOVED AND UPDATED OUR REPO TO [HERE](https://github.com/malekballer/syrian-demon-list-v3)
  
 Welcome to the official **Syrian Demon List**! This platform ranks and showcases the hardest Geometry Dash demon levels completed by Syrian players, complete with leaderboards, player statistics, and verified progress tracking.
 
